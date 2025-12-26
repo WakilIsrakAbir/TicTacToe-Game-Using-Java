@@ -1,8 +1,3 @@
-
-///  A tic tac toe Game is played between two players.
-/// Football --> Team 1, Team2
-/// Team consists of 11 payers.
-///
 public class Game {
     ///  We need two playes,
     ///  Player 1
@@ -89,20 +84,6 @@ public class Game {
         GameInfo(); // Display updated player statistics
     }
 
-
-
-            ///  board.hasWinner ???
-                ///  If yes, current player own the game.
-            /// Give message , print bio
-            /// update statistics of both players.
-
-            /// GUI && JDBC
-
-
-
-
-
-
     /// Print/Show information about the Game
     /// Player 1 Name, & Stat
     /// Player 2 Name, & Stat
@@ -120,7 +101,5 @@ public class Game {
 
     }
 
-
-
-
 }
+
